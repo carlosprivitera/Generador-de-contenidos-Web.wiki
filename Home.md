@@ -16,7 +16,7 @@ Nota:
 https://java.com
 * Para clonar el repositorio del código fuente debe usar el  JDeveloper 12c de Oracle descargado desde: 
 https://www.oracle.com/technetwork/developer-tools/jdev/downloads/index.html 
-* Parra aprender a clonar repositorios desde GitHub con JDeveloper 12c ver las siguientes publicaciones: 
+* Para aprender a clonar repositorios desde GitHub con JDeveloper 12c ver las siguientes publicaciones: 
 https://carlosprivitera.blogspot.com.ar/2017/09/control-de-versiones-y-cambios-en-java.html 
 https://carlosprivitera.blogspot.com.ar/2017/09/trabajando-con-comandos-clone-y-fork-de.html
 
