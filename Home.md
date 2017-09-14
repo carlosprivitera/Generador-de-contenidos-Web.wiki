@@ -7,15 +7,16 @@
 Descargas:
 
 * Para descargar la última versión del código fuente visitar el siguiente repositorio de GitHub:
-* https://github.com/carlosprivitera/Generador-de-contenidos-Web
+https://github.com/carlosprivitera/Generador-de-contenidos-Web
 * Para descargar un ejecutable JAR y probar el software visitar el directorio:
-* https://github.com/carlosprivitera/Generador-de-contenidos-Web/tree/master/Client/deploy
-* Nota:
+https://github.com/carlosprivitera/Generador-de-contenidos-Web/tree/master/Client/deploy
+
+Nota:
 * Para ejecutar el archivo JAR debe tener la Máquina Virtual Java, JVM, instalada desde: 
-* https://java.com
+https://java.com
 * Para clonar el repositorio del código fuente debe usar el  JDeveloper 12c de Oracle descargado desde: 
-*  https://www.oracle.com/technetwork/developer-tools/jdev/downloads/index.html 
+https://www.oracle.com/technetwork/developer-tools/jdev/downloads/index.html 
 * Parra aprender a clonar repositorios desde GitHub con JDeveloper 12c ver las siguientes publicaciones: 
-* https://carlosprivitera.blogspot.com.ar/2017/09/control-de-versiones-y-cambios-en-java.html 
-* https://carlosprivitera.blogspot.com.ar/2017/09/trabajando-con-comandos-clone-y-fork-de.html
+https://carlosprivitera.blogspot.com.ar/2017/09/control-de-versiones-y-cambios-en-java.html 
+https://carlosprivitera.blogspot.com.ar/2017/09/trabajando-con-comandos-clone-y-fork-de.html
 
